@@ -1,0 +1,111 @@
+body {
+    font-family: Arial;
+    background: #0d0d0d;
+    margin: 0;
+    color: white;
+}
+
+.container {
+    width: 450px;
+    margin: 50px auto;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #ff7a00;
+}
+
+p {
+    text-align: center;
+    color: #ccc;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #262626;
+    color: white;
+}
+
+textarea {
+    resize: none;
+    height: 70px;
+}
+
+button {
+    padding: 8px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+#addBtn {
+    background: #ff7a00;
+    width: 100%;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+li {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 10px;
+    background: #262626;
+    border-radius: 8px;
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.done-btn {
+    background: #28a745;
+    margin-top: 8px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    margin-top: 5px;
+}
+
+.edit-btn {
+    background: orange;
+    margin-top: 5px;
+}
+
+.colors {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.color-box {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+.red { background: red; }
+.green { background: green; }
+.blue { background: blue; }
+.yellow { background: yellow; }
+
+#searchInput {
+    margin-bottom: 10px;
+}

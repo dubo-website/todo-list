@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>To Do List</h1>
+    <p>Hello, let's organise your tasks</p>
+
+    <input type="text" id="searchInput" placeholder="Search task...">
+
+    <hr>
+
+    <input type="text" id="taskInput" placeholder="Task Title">
+
+    <textarea id="taskDescription" placeholder="Task Description"></textarea>
+
+    <input type="text" id="taskCategory" placeholder="Category">
+
+    <select id="taskPriority">
+        <option value="">Choose Priority</option>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+    <label>Due Date:</label>
+    <input type="date" id="taskDate">
+
+    <label>Time:</label>
+    <input type="time" id="taskTime">
+
+    <p>Choose task color:</p>
+
+    <div class="colors">
+        <div class="color-box green" data-color="green"></div>
+        <div class="color-box red" data-color="red"></div>
+        <div class="color-box yellow" data-color="yellow"></div>
+        <div class="color-box blue" data-color="blue"></div>
+    </div>
+
+    <button id="addBtn">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
